@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <p align="center">
   <img src="./untitled.gif" alt="Fixkas animated banner" width="100%" />
 </p>
@@ -12,20 +11,32 @@
 
 <table width="100%">
 <tr>
-<td width="66%" valign="top">
-<h3>About Me</h3>
-<p>
-Hey! I'm Kasra, a developer passionate about building things
-and exploring new technologies.
-</p>
-<h3>What I Do</h3>
-<p>
-Add your interests, skills, current projects,
-and technologies here.
-</p>
+<td width="66%" valign="middle">
+<samp>hey >-> </samp>
+  <br/><samp>---</samp><br />
+<samp>
+I'm a frontend developer who spends a lot of time with typeScript.
+mostly coding, trying out tools, and occasionally wandering into
+backend territory to see what's going on there.
+</samp>
+    <br/><samp>---</samp><br />
+<samp>
+no grand roadmap or elaborate product pitch. just experimenting,
+figuring things out, breaking stuff, and occasionally making it work.
+</samp>
+    <br/><samp>---</samp><br />
+<samp>
+<strong>currently:</strong> frontend development, typeScript,
+tooling, and backend experiments.
+</samp>
+    <br/><samp>---</samp><br />
+<samp>REMEMBER </samp>
+<samp>
+  the things you own end up owning you. - tyler
+</samp>
 </td>
-<td width="34%" align="center" valign="top">
-<img src="./assets/profile.png" alt="Kasra" width="180" />
+<td width="34%" align="center" valign="middle">
+<img src="./triangle-Photoroom.png" alt="Kasra" width="100%" />
 </td>
 </tr>
 </table>
