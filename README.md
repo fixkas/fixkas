@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center">
   <img src="./untitled.gif" alt="Fixkas animated banner" width="100%" />
 </p>
