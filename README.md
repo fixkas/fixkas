@@ -5,7 +5,7 @@
 <p align="center">
   <a href="mailto:kasraam385@gmail.com"><img src="https://img.shields.io/badge/-Gmail-EC8627.svg?style=flat-square" alt="Gmail"></a>
   <a href="https://www.linkedin.com/in/kasra-m-hosseini/"><img src="https://img.shields.io/badge/-LinkedIn-D64A25.svg?style=flat-square" alt="LinkedIn"></a>
-  <a href="https://fixkas.vercel.app/"><img src="https://img.shields.io/badge/-Website-913B1B.svg?style=flat-square" alt="Website"></a>
+  <a href="https://fixkas.github.io/"><img src="https://img.shields.io/badge/-Website-913B1B.svg?style=flat-square" alt="Website"></a>
   <a href="https://t.me/fixkas"><img src="https://img.shields.io/badge/-Telegram-4A1F1D.svg?style=flat-square" alt="Telegram"></a>
 </p>
 
