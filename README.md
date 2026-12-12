@@ -12,7 +12,7 @@
 <table width="100%">
 <tr>
 <td width="66%" valign="middle">
-<samp>hey >-> </samp>
+<samp>hey </samp>
   <br/><samp>---</samp><br />
 <samp>
 I'm a frontend developer who spends a lot of time with typeScript.
