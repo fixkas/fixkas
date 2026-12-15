@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./untitled.gif" alt="Fixkas animated banner" width="100%" />
+  <img src="./me-edited.jpg" alt="Fixkas animated banner" width="100%" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 <samp>hey </samp>
   <br/><samp>---</samp><br />
 <samp>
-I'm a frontend developer who spends a lot of time with typeScript.
+frontend developer who spends a lot of time with typescript.
 mostly coding, trying out tools, and occasionally wandering into
 backend territory to see what's going on there.
 </samp>
@@ -26,17 +26,17 @@ figuring things out, breaking stuff, and occasionally making it work.
 </samp>
     <br/><samp>---</samp><br />
 <samp>
-<strong>currently:</strong> frontend development, typeScript,
+<strong>currently:</strong> frontend development, typescript,
 tooling, and backend experiments.
 </samp>
     <br/><samp>---</samp><br />
-<samp>REMEMBER </samp>
+<samp>!remember</samp>
 <samp>
-  the things you own end up owning you. - tyler
+  the things you own end up owning you. 
 </samp>
 </td>
 <td width="34%" align="center" valign="middle">
-<img src="./triangle-Photoroom.png" alt="Kasra" width="100%" />
+<img src="triangle.png" alt="Kasra" width="100%" />
 </td>
 </tr>
 </table>
